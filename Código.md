@@ -1,4 +1,4 @@
-#Python 3
+# Python 3
 
 Importamos todas las librerías a usar en nuestro proyecto:
 - ***from board import SCL, SDA:*** Importa los pines SCL y SDA, que son esenciales para la comunicación I2C.
